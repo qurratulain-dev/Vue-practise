@@ -5,14 +5,8 @@
   </div>
 </template>
 
-<script>
+<script setup>
  import First from "./First.vue"
-  export default {
-    name: "HelloWorld",
-    components: {
-      First
-    }
-  }
 </script>
 
 <style  scoped>
